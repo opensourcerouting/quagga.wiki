@@ -1,5 +1,7 @@
 ## Branches of note
 
+### Mirrored branches from the official Quagga Git
+
 - master or quagga
 
     This branch represents the quagga mainline (branch _master_ on git://git.savannah.nongnu.org/quagga.git).
@@ -14,7 +16,7 @@
 
     Mirror of stable branches from the official Quagga git.
 
-## All other branches are Github local:
+### All other branches are Github local
 
 - quagga-osr-patches
 
